@@ -1,0 +1,187 @@
+.volaryss__login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100dvh;
+    padding: 1rem;
+
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        width: 100%;
+    }
+
+    .volaryss__login-title {
+        font-size: clamp(1.5rem, 4vw, 2.5rem);
+        text-align: center;
+        color: #000;
+    }
+
+    .volaryss__login-main {
+        border: 1px solid #e0e0e0;
+        border-radius: 1rem;
+        max-width: 60rem;
+        max-height: 60rem;
+        height: 40rem;
+        display: flex;
+
+        width: 100%;
+        padding: 0 2rem;
+        background-color: #ffffff;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .volaryss__login-container {
+        display: flex;
+        align-items: center;
+        flex-direction: row-reverse;
+
+        width: 100%;
+        gap: 2rem;
+        .volaryss__login-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            width: 100%;
+            flex: 1;
+
+            .volaryss__login-label {
+                display: flex;
+                flex-direction: column;
+                text-align: start;
+                font-size: 1rem;
+                color: #333;
+                font-weight: 500;
+
+                .volaryss__login-input {
+                    border-radius: 0.5rem;
+                    border: 1px solid #ccc;
+                    padding: 0.75rem 1rem;
+                    margin-top: 0.5rem;
+                    font-size: 1rem;
+                    transition: all 0.3s ease;
+                    border-radius: 2rem;
+                    background: #ffff;
+                    color: #000;
+
+                    &:focus {
+                        outline: none;
+                        border-color: #59c2f4;
+                        box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+                    }
+
+                    &::placeholder {
+                        color: #999;
+                    }
+                }
+            }
+            .volaryss__login-button-container {
+                display: flex;
+                justify-content: center;
+                width: 100%;
+            }
+
+            .volaryss__login-button {
+                padding: 1rem 2.5rem;
+                border-radius: 2rem;
+                border: none;
+                max-width: 20rem;
+                width: 100%;
+                margin-top: 1rem;
+                background-color: #2fb3f1;
+                font-weight: 900;
+                cursor: pointer;
+            }
+        }
+
+        .volaryss__login-image {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 300px;
+            background-color: #f5f5f5;
+            border-radius: 0.5rem;
+        }
+    }
+}
+
+/* Tablets y pantallas medianas (768px - 1024px) */
+@media (max-width: 1024px) {
+    .volaryss__login {
+        .volaryss__login-main {
+            max-width: 50rem;
+            padding: 1.5rem;
+        }
+
+        .volaryss__login-container {
+            gap: 1.5rem;
+
+            .volaryss__login-image {
+                min-height: 250px;
+            }
+        }
+    }
+}
+
+/* Tablets pequeñas (576px - 768px) */
+@media (max-width: 768px) {
+    .volaryss__login {
+        .volaryss__login-main {
+            max-width: 100%;
+            padding: 1.5rem;
+        }
+
+        .volaryss__login-container {
+            flex-direction: column;
+            gap: 1.5rem;
+
+            .volaryss__login-form {
+                width: 100%;
+            }
+
+            .volaryss__login-image {
+                width: 100%;
+                min-height: 200px;
+            }
+        }
+    }
+}
+
+/* Móviles (hasta 576px) */
+@media (max-width: 576px) {
+    .volaryss__login {
+        padding: 0.5rem;
+
+        .volaryss__login-main {
+            padding: 1rem;
+            border-radius: 0.5rem;
+        }
+
+        .volaryss__login-title {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .volaryss__login-container {
+            gap: 1rem;
+
+            .volaryss__login-form {
+                gap: 1rem;
+
+                .volaryss__login-label {
+                    font-size: 0.9rem;
+
+                    .volaryss__login-input {
+                        padding: 0.6rem 0.8rem;
+                        font-size: 0.9rem;
+                    }
+                }
+            }
+
+            .volaryss__login-image {
+                min-height: 150px;
+            }
+        }
+    }
+}
